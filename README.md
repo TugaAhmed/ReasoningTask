@@ -163,23 +163,16 @@ If you use this software, dataset, or any derived material in academic work,
 **please cite both the repository and the associated publication**.
 
 ### Associated Paper
-*(Add link when published)*  
-> T. Yousif, *Eye-Tracking-Based Intrinsic Cognitive Load Assessment in Virtual Reality*.
+*(To be added when published)*  
 
 ### Dataset
 A dataset containing eye-tracking and task performance data collected using this game
-is available at:  
-*(Add dataset link)*
+is available in [HuggingFace](https://huggingface.co/datasets/TugaYousif/VR_Cognitive_Load_EyeTracking_Dataset/tree/main) : 
 
 ### Citation (BibTeX)
-```bibtex
-@software{yousif_FormFusion_vr,
-  author = {Yousif, Tuga},
-  title = {FormFusion VR: A Reasoning-Based Cognitive Load Assessment Game},
-  year = {2025},
-  url = {https://github.com/your-repo},
-}
-```
+The code and dataset are currently associated with a manuscript in preparation. The full citation and publication details will be provided once the manuscript is published.
+For questions about the code or requests to use it, please contact the author at tugakariem@gmail.com.
+
 
 ## License
 
