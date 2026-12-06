@@ -147,9 +147,6 @@ The task performance dataset includes:
   - `no` → incorrect
   - `none` → not filled
 
-- **Selection Times:**  
-  The timestamp at which each empty position was filled during the level.
-
 ## Research Use & Citation
 
 This project is an open-source VR reconstruction of a structured reasoning task, developed
