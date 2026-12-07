@@ -58,7 +58,7 @@ This project was developed, tested, and deployed using the following hardware an
 ### 2. Download **Tobii XR SDK for Unity** (version `3.0.1.179`)
 ### 3. Clone the Repository
 ```bash
-git clone https://github.com/TugaAhmed/ReasoningGame_FormFusion.git
+git clone https://github.com/TugaAhmed/ReasoningTask.git
 ```
 ### 4. Add Tobii XR SDK to the Project
 FormFusion/Packages/TobiiXRSDK_3.0.1.179
